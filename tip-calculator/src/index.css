@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import 'tailwindcss';
+
+@layer utilities {
+  input[type='number']::-webkit-inner-spin-button,
+  input[type='number']::-webkit-outer-spin-button {
+    @apply appearance-none;
+  }
+}
+
+@theme {
+  --color-primary: hsl(172, 67%, 45%);
+  --color-secondary: hsl(183, 100%, 15%);
+  --color-accent-500: hsl(186, 14%, 43%);
+  --color-accent-400: hsl(184, 14%, 56%);
+  --color-accent-200: hsl(185, 41%, 84%);
+  --color-accent-50: hsl(189, 47%, 97%);
+
+  --text-inputs: 1.5rem;
+  --font-weight-default: 700;
+  --font-spacemono: 'Space Mono', sans-serif;
+}
+
+.label {
+  @apply text-accent-500;
+}
+
+.input {
+  @apply w-full bg-accent-50 py-2 px-4 rounded-md focus:outline-none text-end text-inputs appearance-none text-secondary border-2 border-transparent focus:border-accent-400;
+}
+
+.input-icon {
+  @apply absolute left-5 top-[50%] -translate-[50%] text-accent-400;
+}
+
+input[type='number'] {
+  -moz-appearance: textfield;
+}

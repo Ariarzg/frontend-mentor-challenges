@@ -1,0 +1,57 @@
+@use 'reset.css';
+@use 'variables';
+@use 'component';
+@use 'media-queries';
+
+body {
+  background-color: variables.$blue-700;
+  display: grid;
+  place-items: center;
+  font-family: variables.$font-stack;
+  color: variables.$blue-800;
+
+  @include media-queries.mobile {
+    background-color: inherit;
+  }
+}
+
+#success {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+
+  background-color: white;
+  padding: 3rem;
+  border-radius: 2rem;
+  max-width: 27rem;
+
+  @include media-queries.mobile {
+    height: 100%;
+    border-radius: 0;
+    padding: 1.5rem;
+    padding-top: 8rem;
+  }
+}
+
+#dismiss-btn {
+  @include media-queries.mobile {
+    margin-top: auto;
+  }
+}
+
+h1 {
+  font-size: variables.$font-heading-fluid;
+  line-height: 3.25rem;
+}
+
+.confirmation-text {
+  font-size: variables.$font-paragraph-fluid;
+}
+
+img {
+  width: 4rem;
+}
+
+.sent-to {
+  font-weight: 700;
+}
