@@ -24,6 +24,7 @@ jobs:
           cp -r blog-preview-card _build/
           cp -r social-links-card _build/
           cp -r recipe-page _build/
+          cp -r results-summary-component _build/
           cp -r huddle-landing-page _build/
           cp -r product-preview _build/
           cp -r three-column-preview-card _build/
